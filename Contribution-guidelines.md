@@ -1,0 +1,1 @@
+See [CONTRIBUTING.md](https://github.com/willayy/C-Cpp-DevOps/blob/prod/.github/CONTRIBUTING.md)
